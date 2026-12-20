@@ -49,3 +49,14 @@ My analytics portfolio is currently under development and will feature projects 
 
 - [LinkedIn](https://www.linkedin.com/in/daniel-diaz-51b4b1216/)
 - Location: San Diego, California
+
+## Featured Projects
+
+| Project | Tools | Focus |
+|---|---|---|
+| [Sports Ticket Pricing & Profitability](https://github.com/DanielDiaz10/sports-ticket-pricing-profitability) | Excel | Pricing Strategy & Profitability |
+| [Supply Chain Transportation Optimization](https://github.com/DanielDiaz10/supply-chain-transportation-optimization) | Excel Solver | Cost Optimization |
+| [ASEAN Logistics Performance Analysis](https://github.com/DanielDiaz10/asean-logistics-performance-analysis) | Python | Statistical Modeling |
+| [Restaurant Customer Satisfaction](https://github.com/DanielDiaz10/restaurant-customer-satisfaction-analysis) | Python | NLP & Machine Learning |
+| [Mobile App Market Analysis](https://github.com/DanielDiaz10/mobile-app-market-sql-analysis) | MySQL | Database Analytics |
+| [Movie Rental Revenue Analysis](https://github.com/DanielDiaz10/movie-rental-revenue-analysis) | Tableau | Business Intelligence |
