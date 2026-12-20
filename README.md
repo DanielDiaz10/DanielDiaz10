@@ -17,11 +17,9 @@ I am currently pursuing a Master of Science in Business Analytics at Arizona Sta
 
 - **Bachelor of Science in Finance**
   - San Diego State University
-  - GPA: 3.0/4.0
 
 - **Associate of Science in Information Systems - Programming**
   - Southwestern College
-  - GPA: 4.0/4.0
 
 ## Technical Skills
 
